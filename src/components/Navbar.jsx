@@ -86,13 +86,12 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-300 ${
-          open
-            ? "border-b border-border bg-background"
-            : scrolled
-              ? "border-b border-border bg-background/85 backdrop-blur-md"
-              : "border-b border-transparent"
-        }`}
+        className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-300 ${open
+          ? "border-b border-border bg-background"
+          : scrolled
+            ? "border-b border-border bg-background/85 backdrop-blur-md"
+            : "border-b border-transparent"
+          }`}
       >
         <nav aria-label="Primary" className="container-page flex h-16 items-center justify-between gap-4">
           <Link href="/" onClick={close} className="group" aria-label={`${SITE.name} — home`}>
@@ -107,9 +106,8 @@ export default function Navbar() {
                   <Link
                     href={link.href}
                     aria-current={active ? "true" : undefined}
-                    className={`relative rounded-full px-3.5 py-2 text-sm font-medium transition-colors ${
-                      active ? "bg-surface-2 text-foreground" : "text-muted-foreground hover:text-foreground"
-                    }`}
+                    className={`relative rounded-full px-3.5 py-2 text-sm font-medium transition-colors ${active ? "bg-surface-2 text-foreground" : "text-muted-foreground hover:text-foreground"
+                      }`}
                   >
                     {link.label}
                     {active && (
@@ -128,7 +126,7 @@ export default function Navbar() {
               download={SITE.resumeDownloadName}
               className="btn btn-primary btn-sm hidden sm:inline-flex"
             >
-              Resume
+              Resume and doc
               <ArrowUpRight size={15} />
             </a>
             <button
@@ -168,16 +166,14 @@ export default function Navbar() {
                         href={link.href}
                         onClick={close}
                         aria-current={active ? "true" : undefined}
-                        className={`group flex items-center gap-3.5 rounded-2xl px-3 py-3 transition-colors active:scale-[0.99] ${
-                          active ? "bg-surface-2" : "hover:bg-surface-2"
-                        }`}
+                        className={`group flex items-center gap-3.5 rounded-2xl px-3 py-3 transition-colors active:scale-[0.99] ${active ? "bg-surface-2" : "hover:bg-surface-2"
+                          }`}
                       >
                         <span
-                          className={`grid size-10 shrink-0 place-items-center rounded-xl transition-colors ${
-                            active
-                              ? "bg-foreground text-background"
-                              : "bg-brand-soft text-brand-ink group-hover:bg-foreground group-hover:text-background"
-                          }`}
+                          className={`grid size-10 shrink-0 place-items-center rounded-xl transition-colors ${active
+                            ? "bg-foreground text-background"
+                            : "bg-brand-soft text-brand-ink group-hover:bg-foreground group-hover:text-background"
+                            }`}
                         >
                           <Icon size={17} />
                         </span>
