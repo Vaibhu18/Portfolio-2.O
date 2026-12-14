@@ -126,7 +126,7 @@ export default function Navbar() {
               download={SITE.resumeDownloadName}
               className="btn btn-primary btn-sm hidden sm:inline-flex"
             >
-              Resume and doc
+              Resume
               <ArrowUpRight size={15} />
             </a>
             <button
